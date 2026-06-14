@@ -115,6 +115,8 @@ Performance was evaluated using **10-Fold Stratified Cross Validation** on the t
 | Naive Bayes                  | 94.14%        |
 | Decision Tree                | 92.02%        |
 
+![Algorithm Comparison](image/Algorithm_comparison.png)
+
 ---
 
 ## 🏆 Best Performing Model
@@ -159,6 +161,8 @@ Breast-Cancer-Detection---ML/
 │
 ├── breast_cancer_detection.py
 ├── data.csv
+├── image/
+│   └── Algorithm_comparison.png
 └── README.md
 ```
 
